@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIPTL — Sistem Informasi Pemantauan Tindak Lanjut | Falah MF</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #6366f1, #38bdf8);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-glow {
+            background: radial-gradient(circle at top left, rgba(99, 102, 241, 0.08) 0%, transparent 60%);
+        }
+    </style>
+</head>
+<body class="bg-[#050507] text-slate-300 selection:bg-indigo-500/30">
+
+    <!-- Navigasi Sederhana -->
+    <nav class="fixed top-0 w-full z-50 border-b border-white/5 bg-[#050507]/80 backdrop-blur-lg">
+        <div class="max-w-5xl mx-auto px-6 h-16 md:h-20 flex items-center justify-between">
+            <a href="../index.html" class="text-white font-extrabold text-xl tracking-tighter flex items-center group">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
+                KEMBALI
+            </a>
+            <div class="text-[10px] font-bold uppercase tracking-[0.3em] text-slate-500 hidden sm:block">
+                Studi Kasus <span class="text-indigo-500">02</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 md:pt-48 pb-20 bg-glow">
+        
+        <!-- 1. Hero Section -->
+        <section class="max-w-5xl mx-auto px-6 mb-24">
+            <div class="flex items-center space-x-3 mb-6">
+                <span class="h-[1px] w-8 bg-indigo-500"></span>
+                <span class="text-indigo-400 text-[10px] md:text-xs font-bold uppercase tracking-[0.3em]">Sistem Internal / Gov-Tech</span>
+            </div>
+            <h1 class="text-4xl md:text-7xl font-extrabold text-white mb-8 tracking-tighter leading-tight">
+                SIPTL <br class="hidden md:block"> Pemantauan <span class="text-gradient">Tindak Lanjut</span>.
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-400 font-light max-w-3xl mb-12 leading-relaxed">
+                SIPTL adalah sistem internal untuk mencatat dan memantau tindak lanjut hasil pemeriksaan. Di proyek ini, aku ikut mengerjakan bagian Front-end dan tampilan antarmukanya.
+            </p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 py-10 border-y border-white/5">
+                <div>
+                    <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Peran</p>
+                    <p class="text-white font-medium">Front-End Developer</p>
+                </div>
+                <div>
+                    <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Tipe Proyek</p>
+                    <p class="text-white font-medium">Sistem Internal</p>
+                </div>
+                <div>
+                    <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Instansi</p>
+                    <p class="text-white font-medium">BPK Kabupaten Lamandau</p>
+                </div>
+                <div>
+                    <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest mb-2">Teknologi</p>
+                    <p class="text-white font-medium">Laravel & Tailwind</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Placeholder untuk Screenshot Dashboard -->
+        <section class="max-w-7xl mx-auto px-6 mb-32">
+            <div class="aspect-video w-full rounded-[2rem] md:rounded-[3rem] bg-slate-900 border border-white/5 overflow-hidden shadow-2xl relative">
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <img src="../siptl.png" alt="SIPTL Dashboard">
+                </div>
+            </div>
+        </section>
+
+        <div class="max-w-5xl mx-auto px-6 space-y-32">
+            
+            <!-- 2. Latar Belakang Proyek -->
+            <section class="grid md:grid-cols-3 gap-12">
+                <h2 class="text-2xl font-bold text-white uppercase tracking-tighter">Latar Belakang <br>Proyek</h2>
+                <div class="md:col-span-2 space-y-6 text-slate-400 text-lg leading-relaxed font-light">
+                    <p>Dalam proses tindak lanjut hasil pemeriksaan, ada banyak informasi yang perlu dicatat dan dipantau—mulai dari status, progres, sampai dokumen pendukung. Kalau informasinya tersebar di banyak tempat, proses pencarian dan pemantauan bisa jadi merepotkan.</p>
+                    <p>Karena itu, dibutuhkan sistem yang bisa mengumpulkan informasi tersebut dalam satu tempat, sehingga pengguna lebih mudah melihat perkembangan tindak lanjut.</p>
+                </div>
+            </section>
+
+            <!-- 3. Pernyataan Masalah -->
+            <section class="grid md:grid-cols-3 gap-12">
+                <h2 class="text-2xl font-bold text-white uppercase tracking-tighter">Masalah Utama</h2>
+                <div class="md:col-span-2 grid sm:grid-cols-2 gap-8">
+                    <div class="glass-card p-8 rounded-3xl border-white/5">
+                        <h4 class="text-white font-bold mb-4">Pelacakan Manual</h4>
+                        <p class="text-sm leading-relaxed text-slate-400">Kalau pencatatan masih tersebar di spreadsheet, pengguna perlu membuka beberapa file untuk menemukan informasi yang dicari. Riwayat dan status tindak lanjut juga jadi lebih sulit dipantau dari satu tempat.</p>
+                    </div>
+                    <div class="glass-card p-8 rounded-3xl border-white/5">
+                        <h4 class="text-white font-bold mb-4">Minim Pengawasan</h4>
+                        <p class="text-sm leading-relaxed text-slate-400">Belum ada tampilan ringkas yang memperlihatkan perkembangan tindak lanjut secara menyeluruh. Akibatnya, pengguna perlu mengecek informasi satu per satu.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Solusi -->
+            <section class="grid md:grid-cols-3 gap-12">
+                <h2 class="text-2xl font-bold text-white uppercase tracking-tighter">Tentang <br>SIPTL</h2>
+                <div class="md:col-span-2 space-y-6 text-slate-400 text-lg leading-relaxed font-light">
+                    <p>SIPTL (<span class="text-white font-medium">Sistem Informasi Pemantauan Tindak Lanjut</span>) menyediakan dashboard untuk membantu pengguna mencatat dan memantau perkembangan tindak lanjut hasil pemeriksaan.</p>
+                    <p>Di bagian yang aku kerjakan, fokusnya ada pada tampilan antarmuka agar informasi status, progres, dan dokumen lebih mudah ditemukan dan dibaca oleh pengguna.</p>
+                </div>
+            </section>
+
+            <!-- 5. Fitur Unggulan -->
+            <section class="grid md:grid-cols-3 gap-12">
+                <h2 class="text-2xl font-bold text-white uppercase tracking-tighter">Fitur <br>Utama</h2>
+                <div class="md:col-span-2 space-y-12">
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 flex-shrink-0 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-400 font-bold">01</div>
+                        <div>
+                            <h4 class="text-white font-bold mb-2">Status Tindak Lanjut</h4>
+                            <p class="text-sm leading-relaxed">Informasi status membantu pengguna melihat perkembangan setiap tindak lanjut tanpa harus menelusuri catatan yang terpisah.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 flex-shrink-0 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-400 font-bold">02</div>
+                        <div>
+                            <h4 class="text-white font-bold mb-2">Dashboard Monitoring</h4>
+                            <p class="text-sm leading-relaxed">Ringkasan informasi ditampilkan melalui dashboard supaya perkembangan tindak lanjut lebih gampang dipantau.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 flex-shrink-0 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-400 font-bold">03</div>
+                        <div>
+                            <h4 class="text-white font-bold mb-2">Dokumen Pendukung</h4>
+                            <p class="text-sm leading-relaxed">Dokumen pendukung dapat dikelola bersama informasi tindak lanjut, sehingga pengguna lebih mudah menemukan berkas yang berkaitan.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Proses Pengembangan -->
+            <section class="grid md:grid-cols-3 gap-12">
+                <h2 class="text-2xl font-bold text-white uppercase tracking-tighter">Proses <br>Pengembangan</h2>
+                <div class="md:col-span-2 border-l border-white/5 pl-8 space-y-12">
+                    <div>
+                        <h4 class="text-white font-bold mb-2">01. Memahami Alur Kerja</h4>
+                        <p class="text-sm">Memahami alur tindak lanjut dan informasi apa saja yang perlu ditampilkan di dalam sistem.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-2">02. Memahami Struktur Data</h4>
+                        <p class="text-sm">Mempelajari struktur data dan pembagian akses pengguna agar tampilan yang dibuat sesuai dengan kebutuhan sistem.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-2">03. Menyusun Tampilan</h4>
+                        <p class="text-sm">Menyusun tampilan yang tetap rapi meskipun berisi banyak informasi, supaya pengguna lebih gampang menemukan bagian yang dibutuhkan.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-2">04. Implementasi Front-end</h4>
+                        <p class="text-sm">Mengimplementasikan rancangan antarmuka menggunakan teknologi yang dipakai di proyek ini, dengan fokus pada tampilan yang responsif dan mudah dirawat.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Hasil & Dampak -->
+            <section class="py-20 bg-white/[0.02] rounded-[3rem] px-10 text-center">
+                <h2 class="text-3xl font-bold text-white mb-8 tracking-tighter uppercase">Bagian Yang Aku Kerjakan</h2>
+                <p class="text-xl text-slate-400 font-light max-w-2xl mx-auto mb-12 italic leading-relaxed">
+                    Kontribusiku di proyek ini ada di sisi Front-end: menyusun tampilan agar status tindak lanjut, ringkasan monitoring, dan dokumen pendukung bisa diakses lewat antarmuka yang lebih teratur.
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <span class="block text-3xl font-extrabold text-white">Status</span>
+                        <span class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest">Informasi Tindak Lanjut</span>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-extrabold text-white">Dashboard</span>
+                        <span class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest">Ringkasan Monitoring</span>
+                    </div>
+                    <div class="col-span-2 md:col-span-1">
+                        <span class="block text-3xl font-extrabold text-white">Dokumen</span>
+                        <span class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest">Berkas Pendukung</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8. Bagian Tech Stack -->
+            <section class="grid md:grid-cols-3 gap-12 items-center">
+                <h2 class="text-2xl font-bold text-white uppercase tracking-tighter">Teknologi</h2>
+                <div class="md:col-span-2 flex flex-wrap gap-4">
+                    <span class="px-6 py-3 bg-white/5 border border-white/10 rounded-xl text-white font-bold text-xs uppercase tracking-widest">Laravel</span>
+                    <span class="px-6 py-3 bg-white/5 border border-white/10 rounded-xl text-white font-bold text-xs uppercase tracking-widest">Tailwind CSS</span>
+                    <span class="px-6 py-3 bg-white/5 border border-white/10 rounded-xl text-white font-bold text-xs uppercase tracking-widest">MySQL</span>
+                    <span class="px-6 py-3 bg-white/5 border border-white/10 rounded-xl text-white font-bold text-xs uppercase tracking-widest">Blade Components</span>
+                    <span class="px-6 py-3 bg-white/5 border border-white/10 rounded-xl text-white font-bold text-xs uppercase tracking-widest">Figma</span>
+                </div>
+            </section>
+
+            <!-- 9. CTA -->
+            <section class="py-32 text-center border-t border-white/5">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-8 tracking-tighter">Punya ide bikin sistem?</h2>
+                <p class="text-lg text-slate-500 mb-12 max-w-lg mx-auto leading-relaxed">
+                    Lagi punya ide untuk sistem informasi atau dashboard internal? Ceritain aja dulu. Kita ngobrol tentang kebutuhan dan tampilan yang cocok untuk proyekmu.
+                </p>
+                <a href="mailto:falahmaulanaferdian@gmail.com" class="inline-block px-12 py-5 bg-indigo-600 text-white rounded-2xl font-bold text-lg hover:bg-indigo-500 transition-all shadow-2xl shadow-indigo-600/20 active:scale-95">
+                    Yuk, ngobrol!
+                </a>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="py-12 border-t border-white/5">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-[10px] font-bold tracking-[0.3em] text-slate-600 uppercase gap-4">
+            <p>© 2026 Falah Maulana Ferdian.</p>
+            <p>SIPTL · Sistem Informasi</p>
+        </div>
+    </footer>
+
+</body>
+</html>
